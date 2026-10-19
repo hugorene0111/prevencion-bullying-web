@@ -9,7 +9,7 @@
 <body>
 <header>
 <h1>Hablemos del bullying</h1>
-<p>Una comunidad segura comienza con el respeto.</p>
+<p>Una comunidad segura comienza con el respeto. Es lo mas importante y fundamental</p>
 </header>
 <main>
 <section>
