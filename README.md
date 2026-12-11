@@ -9,7 +9,7 @@
 * **Nombre del Proyecto:** Pagina web para informar el bullying en la escuela
 * **Institución:** CBTis 49
 * **Equipo de Desarrollo / Autores:**
-  * Hugo Rene Altamirano Ramirez. Rol: Lider de proyecto, UI designer
+  * Hugo Rene Altamirano Ramirez. Rol: Lider de proyecto, QA Engineer.
   * Gabriela Valentina Chavoya Servin. Rol: tester y UI designer
 * **Grupo y Turno:** 5 semestre F
 * **Profesor(a):** Dunia Luna Martinez
