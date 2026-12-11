@@ -34,9 +34,9 @@ Es una plataforma web bastante minimalista que se enfoca en una encuesta simple 
 
 | Capa / Herramienta | Tecnología / Programa | Versión Recomendada | Función en el Proyecto |
 | :--- | :--- | :--- | :--- |
-| **Frontend** | HTML5 + CSS3 | HTML5 / CSS3 | Estructura semántica, formularios validados y diseño responsivo |
-| **Backend** | PHP (con extensión PDO) | PHP 8.1+ | Lógica de servidor, validación de entradas, CSRF y consultas preparadas |
-| **Base de Datos** | MySQL / MariaDB | MySQL 8.0 / MariaDB 10.6 | Almacenamiento relacional de respuestas del cuestionario y mensajes |
+| **Frontend** | HTML5 + CSS3 | HTML5 / CSS3 | Estructura semántica, formularios validados y diseño  |
+| **Backend** | PHP | PHP 8.1+ | Lógica de servidor, validación de entradas y consultas preparadas |
+| **Base de Datos** | MySQL | MySQL 8.0 | Almacenamiento de las respuestas |
 | **Servidor Local** | XAMPP (Apache + MySQL) | XAMPP 8.2+ | Entorno de desarrollo y pruebas locales en macOS |
 | **Hosting Remoto** | InfinityFree | Plan Free (`sql302.infinityfree.com`) | Servidor web en producción accesible mediante dominio público |
 | **Gestión BD Remota** | phpMyAdmin | phpMyAdmin 5.x | Importación de esquema `.sql`, administración de tablas y auditoría de datos |
