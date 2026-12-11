@@ -1,17 +1,19 @@
 <?php
-$host = "localhost";
-$dbname = "prevencion_bullying";
-$user = "root";
-$password = ""; // Configuración local común de XAMPP; no usar así en producción.
+$config = require __DIR__ . '/config.php';
+
 try {
-$pdo = new PDO(
-"mysql:host=$host;dbname=$dbname;charset=utf8mb4",
-$user,
-$password,
-[PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]
-);
+    $pdo = new PDO(
+        "mysql:host={$config['host']};dbname={$config['dbname']};charset=utf8mb4",
+        $config['user'],
+        $config['password'],
+        [
+            PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
+            PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+            PDO::ATTR_EMULATE_PREPARES   => false,
+        ]
+    );
 } catch (PDOException $e) {
-// No mostrar detalles internos de la base de datos al visitante.
-exit("No fue posible conectar con la base de datos.");
+    error_log("Error de conexión BD: " . $e->getMessage());
+    exit("No fue posible conectar con el servicio en este momento. Intenta más tarde.");
 }
 ?>
